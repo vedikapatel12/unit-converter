@@ -24,7 +24,7 @@ A simple desktop application built using Python and Tkinter that converts values
 1. Clone the repository
 
 ```bash
-git clone <repository-link>
+git clone https://github.com/vedikapatel12/unit-converter
 ```
 
 2. Open the project folder
